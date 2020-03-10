@@ -1,0 +1,35 @@
+# Python_lab1
+
+Name 1: Jayasekhar Koya
+ID: 
+
+Name 2: Yasaswini Marella
+ID:29
+
+Name 3: 
+ID:
+
+## Introduction
+1.Collection of integers that might contain duplicates, nums, return all possible subsets that donot contain null sets.
+2.Sorting the concatenated dictionary by values
+3.Creating Library Management System and Airline Booking Reservation Systems.
+4.Fetching course name and overview using the package Beautiful Soap.
+5.Performing Data Analysis and Classification algorithms on the dataset.
+6.k-means with elbow method and silhouette score.
+7.Performing certain operations on a file.
+8.Multiple Regression on a dataset.
+
+## Objectives
+1.We took the Array length from the user with the values and returning the list.
+2.We concatenate two dictionaries.
+3.Library Management System and Airline Booking Reservation System that shows:
+  Showing inheritance at least once
+  Having one super call
+  At least one private data member in your code
+  Creating instances of all classes and show the relationship between them.
+4.Fetching details from the package.
+5.Calculating KNN and SVM accuracy.
+6.Performing certain operations like Finding balance, minimum payments, credit value.
+
+
+
