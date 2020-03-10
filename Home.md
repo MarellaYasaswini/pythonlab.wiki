@@ -1,4 +1,4 @@
-# Python_lab1
+1. # Python_lab1
 
 Name 1: Jayasekhar Koya
 ID: 
@@ -10,14 +10,14 @@ Name 3:
 ID:
 
 ## Introduction
-1.Collection of integers that might contain duplicates, nums, return all possible subsets that donot contain null sets.
-2.Sorting the concatenated dictionary by values
-3.Creating Library Management System and Airline Booking Reservation Systems.
-4.Fetching course name and overview using the package Beautiful Soap.
-5.Performing Data Analysis and Classification algorithms on the dataset.
-6.k-means with elbow method and silhouette score.
-7.Performing certain operations on a file.
-8.Multiple Regression on a dataset.
+1. Collection of integers that might contain duplicates, nums, return all possible subsets that donot contain null sets.
+2. Sorting the concatenated dictionary by values
+3. Creating Library Management System and Airline Booking Reservation Systems.
+4. Fetching course name and overview using the package Beautiful Soap.
+5. Performing Data Analysis and Classification algorithms on the dataset.
+6. k-means with elbow method and silhouette score.
+7. Performing certain operations on a file.
+8. Multiple Regression on a dataset.
 
 ## Objectives
 1.We took the Array length from the user with the values and returning the list.
