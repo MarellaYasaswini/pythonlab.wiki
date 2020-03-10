@@ -96,3 +96,20 @@ Report which K is the best using the elbow method.
 **Question-7**
 Operations on a file
 ![https://github.com/MarellaYasaswini/pythonlab/blob/master/Screen%20Shot%202020-03-10%20at%206.32.44%20PM.png](https://github.com/MarellaYasaswini/pythonlab/blob/master/Screen%20Shot%202020-03-10%20at%206.32.44%20PM.png)
+![https://github.com/MarellaYasaswini/pythonlab/blob/master/Screen%20Shot%202020-03-10%20at%206.33.36%20PM.png](https://github.com/MarellaYasaswini/pythonlab/blob/master/Screen%20Shot%202020-03-10%20at%206.33.36%20PM.png)
+
+**Output**
+![https://github.com/MarellaYasaswini/pythonlab/blob/master/image.png](https://github.com/MarellaYasaswini/pythonlab/blob/master/image.png)
+![https://github.com/MarellaYasaswini/pythonlab/blob/master/image%20(1).png](https://github.com/MarellaYasaswini/pythonlab/blob/master/image%20(1).png)
+![https://github.com/MarellaYasaswini/pythonlab/blob/master/image%20(2).png](https://github.com/MarellaYasaswini/pythonlab/blob/master/image%20(2).png)
+![https://github.com/MarellaYasaswini/pythonlab/blob/master/image%20(3).png](https://github.com/MarellaYasaswini/pythonlab/blob/master/image%20(3).png)
+
+**Question-8**
+Create Multiple Regression by choosing a dataset of your choice (again before evaluating, clean the data set 
+with the EDA learned in the class). Evaluate the model using RMSE and R2 and also report if you saw any improvement before and after the EDA.
+![https://github.com/MarellaYasaswini/pythonlab/blob/master/8.png](https://github.com/MarellaYasaswini/pythonlab/blob/master/8.png)
+![https://github.com/MarellaYasaswini/pythonlab/blob/master/8-1.png](https://github.com/MarellaYasaswini/pythonlab/blob/master/8-1.png)
+
+**Output**
+![https://github.com/MarellaYasaswini/pythonlab/blob/master/8output.png](https://github.com/MarellaYasaswini/pythonlab/blob/master/8output.png)
+
