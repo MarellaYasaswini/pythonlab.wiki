@@ -1,13 +1,16 @@
 # Python_lab1
 
 Name 1: Jayasekhar Koya
+
 ID: 9
 
 Name 2: Yasaswini Marella
-ID:29
+
+ID: 29
 
 Name 3: Sai Haneesh Tanneru
-ID:14
+
+ID: 14
 
 ## Introduction
 1. Collection of integers that might contain duplicates, nums, return all possible subsets that donot contain null sets.
@@ -40,7 +43,7 @@ We used O(n^2) complexity for extracting longest sub-string without repetitive c
 from a string. We try to improve the complexity to O(n) in future.
 
 ## Workflow
-**Question-1**
+**Question-1:** 
 Computing the subsets from the dataset.
 **Program**
 
