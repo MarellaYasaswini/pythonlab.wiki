@@ -1,13 +1,13 @@
 # Python_lab1
 
 Name 1: Jayasekhar Koya
-ID: 
+ID: 9
 
 Name 2: Yasaswini Marella
 ID:29
 
-Name 3: 
-ID:
+Name 3: Sai Haneesh Tanneru
+ID:14
 
 ## Introduction
 1. Collection of integers that might contain duplicates, nums, return all possible subsets that donot contain null sets.
