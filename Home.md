@@ -35,7 +35,15 @@ ID:
    with the EDA learned in the class). Evaluate the model using RMSE and R2 and also report if you saw any 
    improvement before and after the EDA.
 
-## 
+## Approaches
+We used O(n^2) complexity for extracting longest sub-string without repetitive characters
+from a string. We try to improve the complexity to O(n) in future.
+
+## Workflow
+**Question-1**
+Computing the subsets from the dataset.
+**Program**
+
 
 
 
