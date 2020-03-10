@@ -94,3 +94,5 @@ Report which K is the best using the elbow method.
 ![https://github.com/MarellaYasaswini/pythonlab/blob/master/6out2.png](https://github.com/MarellaYasaswini/pythonlab/blob/master/6out2.png)
 
 **Question-7**
+Operations on a file
+![https://github.com/MarellaYasaswini/pythonlab/blob/master/Screen%20Shot%202020-03-10%20at%206.32.44%20PM.png](https://github.com/MarellaYasaswini/pythonlab/blob/master/Screen%20Shot%202020-03-10%20at%206.32.44%20PM.png)
