@@ -20,16 +20,24 @@ ID:
 8. Multiple Regression on a dataset.
 
 ## Objectives
-1.We took the Array length from the user with the values and returning the list.
-2.We concatenate two dictionaries.
-3.Library Management System and Airline Booking Reservation System that shows:
-  Showing inheritance at least once
-  Having one super call
-  At least one private data member in your code
-  Creating instances of all classes and show the relationship between them.
-4.Fetching details from the package.
-5.Calculating KNN and SVM accuracy.
-6.Performing certain operations like Finding balance, minimum payments, credit value.
+1. We took the Array length from the user with the values and returning the list.
+2. We concatenate two dictionaries.
+3. Library Management System and Airline Booking Reservation System that shows:
+    Showing inheritance at least once
+    Having one super call
+    At least one private data member in your code
+    Creating instances of all classes and show the relationship between them.
+4. Fetching details from the package.
+5. Calculating KNN and SVM accuracy.
+6. Performing certain operations like Finding balance, minimum payments, credit value.
+7. Operations on a file.
+8. Create Multiple Regression by choosing a dataset of your choice (again before evaluating, clean the data set 
+   with the EDA learned in the class). Evaluate the model using RMSE and R2 and also report if you saw any 
+   improvement before and after the EDA.
+
+## 
+
+
 
 
 
